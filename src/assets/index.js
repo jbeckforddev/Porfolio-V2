@@ -23,6 +23,8 @@ import VercelIcon from "./icons/vercel.svg"
 import RenderIcon from "./icons/render.svg"
 import TypeScripIcon from "./icons/typescript.svg"
 import NextICON from "./icons/next.svg"
+import BaileysIcon from "./icons/Baileys_API.png"
+import SQLiteIcon from "./icons/SQLite.svg"
 
 // Proyects Screenshots
 import oboeEditsImg from "./images/proyects_shots/758shots_so.png"
@@ -30,6 +32,8 @@ import calcImg from "./images/proyects_shots/678shots_so.png"
 import portfolioImg from "./images/proyects_shots/743shots_so.png"
 import simpsonImg from "./images/proyects_shots/102shots_so.png"
 import dragonballImg from "./images/proyects_shots/243shots_so.png"
+import AuraBaneer from "./images/proyects_shots/AuraBot.jpg"
+import Api from "./images/proyects_shots/shot_x.png"
 
 //UI
 import WhatsAppUI from './UI/whatsapp.svg'
@@ -78,6 +82,9 @@ export const vercel = VercelIcon
 export const render = RenderIcon
 export const TS = TypeScripIcon
 export const Next = NextICON
+export const Baileys = BaileysIcon
+export const SQLite = SQLiteIcon
+
 
 
 
@@ -87,6 +94,8 @@ export const calc = calcImg
 export const portfolio = portfolioImg
 export const LosSimpson = simpsonImg
 export const DragonBall = dragonballImg
+export const AuraBot = AuraBaneer
+export const ApiShot = Api
 
 
 //UI

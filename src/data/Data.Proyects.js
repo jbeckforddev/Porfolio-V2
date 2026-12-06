@@ -1,27 +1,29 @@
-import { JS, HTML, React, CSS, oboeEdits, calc, portfolio, vite, LosSimpson, TS, Tailwind, DragonBall, Next } from "./../assets/index.js"
+import { JS, HTML, React, CSS, oboeEdits, calc, portfolio, vite, TS, Next, node, Baileys, SQLite, AuraBot, ApiShot, Astro } from "./../assets/index.js"
 
 const PROYECT_DATA = [
   {
-    title: "Dragon Ball Wiki",
-    description: 'Un Proyecto bastante grande para Ampliar conociemientos sobre Los frameworks (Aún En desarroyo)',
-    imgSrc: DragonBall.src,
-    imgScreen: 'Captura de pantalla De la Wikipedia de Dragon Ball',
-    frameworks: ['Next', 'TypeScript','React', 'Tailwind'],
-    tags: [Next.src, Tailwind.src, TS.src, React.src],
-    githubLink: 'https://github.com/jerielweb/dragon-ball-wiki',
-    liveLink: 'https://dragon-ball-wiki.vercel.app/',
-    status: 2
+    title: 'Aura Reed Bot',
+    description: 'Bot de WhatsApp que te da el privilegio de entretenimiento, crear medios, presonalizacion y mucho más, en una manera divertida y entretenida.',
+    imgSrc: AuraBot.src,
+    imgScreen: 'Banner de Aura Bot',
+    frameworks: ['TypeScript', 'Node', 'SQLite', 'Baileys'],
+    tags: [node.src, TS.src, SQLite.src, Baileys.src],
+    githubLink: 'https://github.com/jbeckforddev/Aura-Bot-2.0',
+    liveLink: 'https://whatsapp.com/channel/0029VbDiWm4JkK77W1KvXN0m',
+    status: 3,
+    isOpenSource: true
   },
   {
-    title: 'Los Simpson',
-    description: 'En este Proyecto me enfoque en como funcionan las apis y quise aplicar mis conocimientos en este pequeño proyecto que hice :)',
-    imgSrc: LosSimpson.src,
-    imgScreen: 'Captura de pantalla De los Simpson',
-    frameworks: ['ReactTS', 'TypeScript', 'CSS', 'Vite'],
-    tags: [React.src, TS.src, CSS.src, vite.src],
-    githubLink: 'https://github.com/jerielweb/los-sipmson',
-    liveLink: 'https://los-sipmson.vercel.app/',
-    status: 3
+    title: 'Aetheryx API',
+    description: 'Una API rest privada que te facilita la creacion de tus apps Favoritas',
+    imgSrc: ApiShot.src,
+    imgScreen: 'Página de Aetheryx API',
+    frameworks: ['TypeScript', 'Node', 'SQLite', 'Astro', 'CSS'],
+    tags: [node.src, TS.src, Astro.src, CSS.src, SQLite.src],
+    githubLink: '',
+    liveLink: 'https://api.aetheryx.xyz/',
+    status: 2,
+    isOpenSource: false
   },
   {
     title: 'Oboe Edits',
@@ -30,9 +32,10 @@ const PROYECT_DATA = [
     imgScreen: 'Captura de pantalla del sitio Oboe Edits',
     frameworks: ['ReactJS', 'JavaScript', 'CSS', 'Vite'],
     tags: [React.src, JS.src, CSS.src, vite.src],
-    githubLink: 'https://github.com/jerielweb/Oboe-Edits',
+    githubLink: 'https://github.com/jbeckforddev/Oboe-Edits',
     liveLink: 'https://oboe-edits.vercel.app/',
-    status: 2
+    status: 0,
+    isOpenSource: true
   },
   {
     title: 'Calculadora',
@@ -41,9 +44,10 @@ const PROYECT_DATA = [
     imgScreen: 'Captura de pantalla De la calculadora',
     frameworks: ['HTML', 'CSS', 'JavaScript'],
     tags: [HTML.src, CSS.src, JS.src],
-    githubLink: 'https://github.com/jerielweb/calculadora',
-    liveLink: 'https://jerielweb.github.io/calculadora/',
-    status: 3
+    githubLink: 'https://github.com/jbeckforddev/calculadora',
+    liveLink: 'https://jbeckforddev.github.io/calculadora/',
+    status: 3,
+    isOpenSource: true
   },
   {
     title: 'Porfolio V1',
@@ -52,9 +56,10 @@ const PROYECT_DATA = [
     imgScreen: 'Captura de pantalla De la mi primer portafolio',
     frameworks: ['HTML', 'CSS', 'JavaScript'],
     tags: [HTML.src, CSS.src, JS.src],
-    githubLink: 'https://github.com/jerielweb/portfolio',
-    liveLink: 'https://jerielweb.github.io/portfolio',
-    status: 3
+    githubLink: 'https://github.com/jbeckforddev/portfolio',
+    liveLink: 'https://jbeckforddev.github.io/portfolio',
+    status: 0,
+    isOpenSource: true
   },
 ];
 
